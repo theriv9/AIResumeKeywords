@@ -1,0 +1,4 @@
+# requirements.txt
+streamlit                # Core UI framework
+openai                   # Official OpenAI client (works with Azure too)
+python-dotenv            # Loads .env file safely
