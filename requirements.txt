@@ -2,3 +2,4 @@
 streamlit                # Core UI framework
 openai                   # Official OpenAI client (works with Azure too)
 python-dotenv            # Loads .env file safely
+azure-ai-textanalytics==5.3.0

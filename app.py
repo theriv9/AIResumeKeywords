@@ -1,7 +1,9 @@
 import streamlit as st
 from dotenv import load_dotenv
 import os
-from azure.ai.language.text import TextAnalyticsClient
+#from azure.ai.textanalytics import TextAnalyticsClient import TextAnalyticsClient
+from azure.ai.textanalytics import TextAnalyticsClient
+#from azure.core.credentials import AzureKeyCredential
 from azure.core.credentials import AzureKeyCredential
 load_dotenv()
 st.title("Resume Keyword Extractor")
